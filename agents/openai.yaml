@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Image"
+  short_description: "Use MiMo vision to read screenshots"
+  default_prompt: "Use $read-image to read this local screenshot and summarize the visible content."
